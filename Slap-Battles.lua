@@ -195,11 +195,14 @@ local function startAura()
         event = ReplicatedStorage:FindFirstChild("GoldenHit")
         extraArg = true
     -- Исключение для MR
-    elseif gloveName == "MR" then
+        elseif gloveName == "MR" then
         event = ReplicatedStorage:FindFirstChild("MisterHit")
     -- Исключение для Za Hando
     elseif gloveName == "Za Hando" then
         event = ReplicatedStorage:FindFirstChild("zhramt")
+    -- Исключение для Orbit
+    elseif gloveName == "Orbit" then
+        event = ReplicatedStorage:FindFirstChild("Orbihit")
     else
         -- Обычный поиск для остальных перчаток
         local eventNames = {
